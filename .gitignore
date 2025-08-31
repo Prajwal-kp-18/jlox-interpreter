@@ -1,0 +1,37 @@
+# Compiled class files
+/bin/
+*.class
+
+# Log files
+*.log
+
+# IDE-specific files
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# VS Code specific
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# Maven and Gradle
+/target/
+/build/
+.gradle/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# VM crash logs
+hs_err_pid*
